@@ -1,0 +1,48 @@
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    min-width: 50%;
+    height: 60%;
+    background-color: gray;
+    color: #fff;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+  
+  .chat-msg {
+    width: fit-content;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: lightgray;
+    color: #000;
+  }
+  
+  .input-text-box {
+    display: flex;
+    justify-content: end;
+    height: 3rem;
+    border-radius: 0.5rem;
+    width: 100%;
+  }
+  input {
+    background-color: white;
+    flex: 1;
+    border: 1px solid lightgray;
+    border-radius: 0.5rem 0 0 0.5rem;
+    padding-left: 1rem;
+  }
+  
+  input::placeholder {
+    color: gray;
+  }
+  
+  button {
+    width: 7.5rem;
+    background-color: lightgray;
+    border: 1px solid lightgray;
+    border-radius: 0 0.5rem 0.5rem 0;
+  }
+  
